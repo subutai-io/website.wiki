@@ -31,8 +31,15 @@ Here we're going to go through the following steps:
 
 1. Create a local peer environment
 2. Upload ssh keys and access
-3. Expose your application with port mapping
-4. Expose it with domain name
+3. Expose your application with a port mapping
+4. Bind it to a domain name
+
+## Sharing with Just Friends
+
+1. Going private
+2. Sharing with friends
+3. Setting up billing
+4. Market values
 
 
 

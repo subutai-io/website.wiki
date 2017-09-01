@@ -8,7 +8,5 @@ You're an ambassador of Kwan, oops wrong movie, I mean of the Khan, and you're t
   - at least 200GB of free space
 - Check if your OS is supported: see [Getting Started](https://subutai.io/installation.html)
 
-## Get online
-
-I like doing a Google Hangout session where I can record it and post online to share with friends. You can use what you like but make sure you can share your desktop.
+> I like doing a Google Hangout session where I can record it and post online to share with friends. You can use what you like but make sure you can share your desktop.
 

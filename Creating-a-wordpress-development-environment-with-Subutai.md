@@ -1,4 +1,4 @@
-## Setting up a wordpress environment on the Hub
+## 1. Setting up a wordpress environment on the Hub
 
 1. Logged in on the hub.
 2. Click "Environments".
@@ -7,7 +7,7 @@
 10. Success! Click "Build" and wait for the magic to happen.
 11. After environment is healthy, I SSH into it through the Tray.
 
-## Setting up Wordpress Environment
+## 2. Setting up Wordpress Environment
 
 1. apt update && apt upgrade
 2. Reading documentation on wp-cli: https://wp-cli.org/ Requirements: WP >= 3.7, PHP >= 5.3.29
@@ -39,6 +39,10 @@
 13. PHP didn't work. Of course, it's not enabled on apache. sudo apt-get install php libapache2-mod-php php-mcrypt php-mysql
 14. http://subutai-blog.stage-hub.net/blog redirects to install script
 15. Successful install!
+
+## 3. Configuring git repository
+
+Studying https://wpbeaches.com/set-git-workflow-local-devlopment-webserver/
 
 ## References
 

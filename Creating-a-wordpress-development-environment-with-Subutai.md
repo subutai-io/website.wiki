@@ -40,7 +40,7 @@
 14. http://subutai-blog.stage-hub.net/blog redirects to install script
 15. Successful install!
 
-##References##
+## References
 
 https://help.ubuntu.com/community/WordPress
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04

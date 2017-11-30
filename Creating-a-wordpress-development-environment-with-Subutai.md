@@ -44,6 +44,8 @@
 
 Studying this: https://wpbeaches.com/set-git-workflow-local-devlopment-webserver/
 
+See also: http://www.designcollective.io/blogs/manage-wordpress-with-git
+
 ## References
 
 https://help.ubuntu.com/community/WordPress

@@ -37,7 +37,7 @@
 11. sudo gzip -d /usr/share/doc/wordpress/examples/setup-mysql.gz
 12. sudo bash /usr/share/doc/wordpress/examples/setup-mysql -n wp_subutai subutai-blog.stage-hub.net
 13. PHP didn't work. Of course, it's not enabled on apache. sudo apt-get install php libapache2-mod-php php-mcrypt php-mysql
-14. http://subutai-blog.stage-hub.net/ redirects to install script
+14. http://subutai-blog.stage-hub.net/blog redirects to install script
 15. Successful install!
 
 References

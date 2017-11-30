@@ -42,7 +42,7 @@
 
 ## 3. Configuring git repository
 
-Studying https://wpbeaches.com/set-git-workflow-local-devlopment-webserver/
+Studying this: https://wpbeaches.com/set-git-workflow-local-devlopment-webserver/
 
 ## References
 

@@ -48,7 +48,7 @@ See also: http://www.designcollective.io/blogs/manage-wordpress-with-git
 
 ## References
 
-https://help.ubuntu.com/community/WordPress
-https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
-https://www.digitalocean.com/community/tutorials/como-instalar-o-wordpress-com-lamp-no-ubuntu-16-04-pt
-https://help.ubuntu.com/lts/serverguide/wordpress.html
+- https://help.ubuntu.com/community/WordPress
+- https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
+- https://www.digitalocean.com/community/tutorials/como-instalar-o-wordpress-com-lamp-no-ubuntu-16-04-pt
+- https://help.ubuntu.com/lts/serverguide/wordpress.html
